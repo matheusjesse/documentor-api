@@ -1,0 +1,42 @@
+# Ambientes Virtuais
+venv/
+.venv/
+env/
+.env
+
+# Arquivos de Cache e Bytecode do Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Pastas de distribuição e build
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Arquivos de IDEs e Editores de Código
+# Visual Studio Code
+.vscode/
+# PyCharm
+.idea/
+
+# Arquivos de Testes
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Segredos e Variáveis de Ambiente (MUITO IMPORTANTE)
+*.env
+.env.*
+secrets.yaml
+
+# Arquivos de Sistema Operacional
+# macOS
+.DS_Store
+# Windows
+Thumbs.db
+
+# Arquivos de Log
+*.log
